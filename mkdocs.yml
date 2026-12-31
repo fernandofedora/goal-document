@@ -63,8 +63,7 @@ extra_css:
 plugins:
   - search
   # English is the main language (site root); Spanish lives under /es/.
-  # Each page is a pair: name.en.md + name.es.md. A page with no suffix
-  # (the developer pages, until D9) is shown in both languages.
+  # Each page is a pair: name.en.md + name.es.md.
   - i18n:
       docs_structure: suffix
       fallback_to_default: true
@@ -117,8 +116,6 @@ plugins:
             FAQ: Preguntas frecuentes
             Glossary: Glosario
             Report a problem: Reporta un problema
-            Developers: Desarrolladores
-            Repositories: Repositorios
   # The old pages were Spanish, so their URLs go to the Spanish version.
   - redirects:
       redirect_maps:
@@ -130,6 +127,38 @@ plugins:
         # Reports was split into Dashboard and Export to Excel (D2).
         your-numbers/reports.md: https://fernandofedora.github.io/goal-document/your-numbers/dashboard/
         user/faq.md: https://fernandofedora.github.io/goal-document/es/help/faq/
+        # Developer pages moved to the app READMEs (D9). They were built in
+        # both languages, so both URLs redirect.
+        repos.md: https://github.com/fernandofedora/goals-server#readme
+        es/repos.md: https://github.com/fernandofedora/goals-server#readme
+        dev/index.md: https://github.com/fernandofedora/goals-server#readme
+        dev/arquitectura.md: https://github.com/fernandofedora/goals-server#architecture
+        dev/contribucion.md: https://github.com/fernandofedora/goals-server/blob/master/CONTRIBUTING.md
+        dev/frontend.md: https://github.com/fernandofedora/goals-client#readme
+        dev/backend.md: https://github.com/fernandofedora/goals-server/blob/master/docs/api.md
+        dev/postman.md: https://github.com/fernandofedora/goals-server#api
+        dev/scripts.md: https://github.com/fernandofedora/goals-server#api
+        dev/base-datos.md: https://github.com/fernandofedora/goals-server#database
+        dev/instalacion.md: https://github.com/fernandofedora/goals-server#quick-start
+        dev/configuracion.md: https://github.com/fernandofedora/goals-server#configuration
+        dev/workflow.md: https://github.com/fernandofedora/goals-server/blob/master/CONTRIBUTING.md
+        dev/seguridad.md: https://github.com/fernandofedora/goals-server#security
+        dev/tests.md: https://github.com/fernandofedora/goals-server#testing
+        dev/deploy.md: https://github.com/fernandofedora/goals-server#deployment
+        es/dev/index.md: https://github.com/fernandofedora/goals-server#readme
+        es/dev/arquitectura.md: https://github.com/fernandofedora/goals-server#architecture
+        es/dev/contribucion.md: https://github.com/fernandofedora/goals-server/blob/master/CONTRIBUTING.md
+        es/dev/frontend.md: https://github.com/fernandofedora/goals-client#readme
+        es/dev/backend.md: https://github.com/fernandofedora/goals-server/blob/master/docs/api.md
+        es/dev/postman.md: https://github.com/fernandofedora/goals-server#api
+        es/dev/scripts.md: https://github.com/fernandofedora/goals-server#api
+        es/dev/base-datos.md: https://github.com/fernandofedora/goals-server#database
+        es/dev/instalacion.md: https://github.com/fernandofedora/goals-server#quick-start
+        es/dev/configuracion.md: https://github.com/fernandofedora/goals-server#configuration
+        es/dev/workflow.md: https://github.com/fernandofedora/goals-server/blob/master/CONTRIBUTING.md
+        es/dev/seguridad.md: https://github.com/fernandofedora/goals-server#security
+        es/dev/tests.md: https://github.com/fernandofedora/goals-server#testing
+        es/dev/deploy.md: https://github.com/fernandofedora/goals-server#deployment
   - glightbox
   - git-revision-date-localized:
       type: date
@@ -185,21 +214,3 @@ nav:
       - FAQ: help/faq.md
       - Glossary: help/glossary.md
       - Report a problem: help/report-a-problem.md
-  # Temporary: moves to the goals-server and goals-client READMEs (D7, D8)
-  # and leaves the site in D9.
-  - Developers:
-      - Repositories: repos.md
-      - dev/index.md
-      - dev/arquitectura.md
-      - dev/contribucion.md
-      - dev/frontend.md
-      - dev/backend.md
-      - dev/postman.md
-      - dev/scripts.md
-      - dev/base-datos.md
-      - dev/instalacion.md
-      - dev/configuracion.md
-      - dev/workflow.md
-      - dev/seguridad.md
-      - dev/tests.md
-      - dev/deploy.md
