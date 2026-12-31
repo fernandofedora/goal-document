@@ -23,7 +23,7 @@ Select **Mark all as read** to clear them.
 | **Budget alerts** | When a [budget](../plans/budgets.md#get-an-email-before-you-run-out) reaches 80% of its limit in its current period, and again at 100%. |
 | **Monthly summary** | On the 1st of each month: how last month went, with income, expenses, where you spent the most and your goals. |
 
-Use the switch next to each one to turn it on or off. The change is saved straight away.
+Both start turned on. Use the switch next to each one to turn it off or on again. The change is saved straight away.
 
 ### Stop the monthly summary from the email
 

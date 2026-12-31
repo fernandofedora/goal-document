@@ -40,7 +40,7 @@ Usa las flechas para ver periodos anteriores.
 
 ## Recibe un correo antes de quedarte sin presupuesto
 
-Activa **Alertas de presupuesto** en tu **Perfil**. Goals te escribe una vez cuando un presupuesto llega al 80% en su periodo actual, y otra cuando llega al 100%.
+Goals te escribe una vez cuando un presupuesto llega al 80% en su periodo actual, y otra cuando llega al 100%. Estas **Alertas de presupuesto** vienen activadas; puedes desactivarlas en tu **Perfil**, en **Notificaciones**.
 
 ## Edita o elimina un presupuesto
 

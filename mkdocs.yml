@@ -44,6 +44,7 @@ markdown_extensions:
   - toc:
       permalink: true
   - attr_list
+  - def_list
   - footnotes
   - pymdownx.details
   - pymdownx.superfences:
@@ -114,6 +115,8 @@ plugins:
             Privacy and security: Privacidad y seguridad
             Help: Ayuda
             FAQ: Preguntas frecuentes
+            Glossary: Glosario
+            Report a problem: Reporta un problema
             Developers: Desarrolladores
             Repositories: Repositorios
   # The old pages were Spanish, so their URLs go to the Spanish version.
@@ -180,6 +183,8 @@ nav:
       - Privacy and security: your-account/security.md
   - Help:
       - FAQ: help/faq.md
+      - Glossary: help/glossary.md
+      - Report a problem: help/report-a-problem.md
   # Temporary: moves to the goals-server and goals-client READMEs (D7, D8)
   # and leaves the site in D9.
   - Developers:

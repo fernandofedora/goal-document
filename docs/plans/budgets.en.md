@@ -40,7 +40,7 @@ Use the arrows to look at earlier periods.
 
 ## Get an email before you run out
 
-Turn on **Budget alerts** in your **Profile**. Goals emails you once when a budget reaches 80% in its current period, and again when it reaches 100%.
+Goals emails you once when a budget reaches 80% in its current period, and again when it reaches 100%. These **Budget alerts** start turned on; you can turn them off in your **Profile**, under **Notifications**.
 
 ## Edit or delete a budget
 
