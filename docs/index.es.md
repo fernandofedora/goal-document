@@ -20,7 +20,7 @@ Goals te ayuda a registrar tus ingresos y gastos, poner presupuestos y ver en qu
 
 -   **El día a día**
 
-    Registra transacciones, administra tus tarjetas, pon presupuestos y lee tus reportes.
+    Registra transacciones, administra tus tarjetas, pon presupuestos y mira tus números.
 
     [Transacciones](everyday-money/transactions.md)
 

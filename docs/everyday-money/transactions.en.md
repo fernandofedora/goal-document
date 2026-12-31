@@ -1,24 +1,59 @@
 # Transactions
 
-## Record expenses and income
-- Open **Transactions** and choose the type (Expense or Income).
-- Fill in the required fields:
-  - Description: what the transaction is.
-  - Amount: a number with two decimals.
-  - Date: the day it happened.
-  - Category: for expenses and income; it keeps your reports organized.
-  - Payment method (expenses only): Cash or Card.
-  - Card: if the method is Card, pick one of your saved cards.
-- Save it and check that it shows up in the list.
+Every expense and every income you record is a transaction. Your balances, budgets and charts are all built from them.
 
-## Edit and delete
-- You can edit a transaction to fix its details.
-- You can also delete it if you no longer need it.
+**Where:** **Transactions** in the menu, or the **+ Transaction** button in the top bar.
 
-## History filters
-- Filter by type (Expense/Income/All), payment method, category, month and year.
-- Combine filters to find specific transactions.
+## Record an expense or an income
 
-## Tips
-- Use clear, consistent categories.
-- Use the real date of the transaction so your charts are accurate.
+1. Open **Transactions**. The **Add Transaction** form is at the top.
+2. Choose **Expense** or **Income**.
+3. Fill in **Description** and **Amount**, and pick the **Date**.
+4. Pick a **Category**. Don't have the one you need? Select **+ New category** to create it without leaving the form.
+5. Optional: add **Tags** to group transactions from different categories, such as a trip.
+6. Say where the money moved:
+    - For an expense, choose the **Payment Method**: **Cash**, **Card** (then pick the card) or **Account** (then pick the bank account).
+    - For an income, choose the **Income method**: **Cash** or **Account** (then pick the account).
+7. Select **+ Add Expense** or **+ Add Income**.
+
+!!! tip "Faster: the + Transaction button"
+    From any page, select **+ Transaction** in the top bar or press ++n++. The same form opens in a window, with today's date already set. Select **Save and add another** to record several in a row.
+
+## Find a transaction
+
+The **Transaction History** below the form shows one month at a time.
+
+- Change the month and year with the two selectors.
+- Type in **Search by description** to find a transaction by its name.
+- Select **Filters** to narrow the list by type, payment method, category, tag, account, card, a date range (**From**, **To**) or an amount range. Select **Clear** to remove them all.
+
+At the top of the history you see the income, expenses and balance of what is shown.
+
+## Edit, duplicate or delete
+
+Open the actions menu at the end of a row:
+
+- **Edit**: change any detail and select **Save Changes**.
+- **Duplicate**: makes a copy, useful for expenses that repeat.
+- **Delete**: removes it after you confirm.
+
+!!! warning
+    Deleting a transaction cannot be undone.
+
+### Change many at once
+
+Select the box at the start of each row (or the one in the header, to pick the whole page). Then choose **Change category** and **Apply**, or delete them all at once.
+
+## Export to a spreadsheet
+
+Select **Export CSV** to download what the history shows, with your filters applied. For a full report with several sheets, use [Export to Excel](../your-numbers/export.md).
+
+## Money moved between your own accounts
+
+Moving money from one of your accounts to another, or paying your credit card, is not spending. Record it with a **transfer** category (for example, "Between my accounts" or "Card payment"): it changes the balances of both accounts but does not count as income or expense in your totals. See [Categories](categories.md) and [Credit cards](credit-cards.md#pay-your-card).
+
+## Related
+
+- [Bank accounts](bank-accounts.md)
+- [Categories](categories.md)
+- [Budgets](../plans/budgets.md)
