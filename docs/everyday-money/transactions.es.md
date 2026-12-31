@@ -61,3 +61,6 @@ Pasar dinero de una de tus cuentas a otra, o pagar tu tarjeta de crédito, no es
 - [Cuentas bancarias](bank-accounts.md)
 - [Categorías](categories.md)
 - [Presupuestos](../plans/budgets.md)
+- [Divide una transacción](split.md)
+- [Importa transacciones desde un archivo](import.md)
+- [Categoriza transacciones pendientes](../save-time/categorize.md)

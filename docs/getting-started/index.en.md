@@ -11,3 +11,5 @@ Once that is done, these guides help you every day:
 - [Transactions](../everyday-money/transactions.md): record, find and fix your expenses and income.
 - [Budgets](../plans/budgets.md): set a limit and see how much you have left.
 - [Dashboard](../your-numbers/dashboard.md): see your month at a glance.
+
+Want Goals on your home screen? [Install it on your phone or computer](install.md).

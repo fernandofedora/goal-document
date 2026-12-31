@@ -22,7 +22,7 @@ Todas las tarjetas de abajo siguen el mismo periodo, salvo las que dicen otra co
 
 | Tarjeta | Qué responde |
 |---|---|
-| **Patrimonio** | Cuánto suman tus cuentas, inversiones y deudas al cierre de cada mes. |
+| **Patrimonio** | Cuánto suman tus cuentas e inversiones, menos la deuda de tus tarjetas, al cierre de cada mes. Mira [Patrimonio](net-worth.md). |
 | **Ingresos vs Gastos** | Cuánto entró y cuánto salió, mes a mes. |
 | **Categorías de Gastos** | En qué se fue tu gasto. |
 | **Categorías de Ingresos** | De dónde vinieron tus ingresos. |

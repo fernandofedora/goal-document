@@ -95,6 +95,23 @@ plugins:
             Your numbers: Ver tus números
             Dashboard: Pantalla de Inicio
             Export to Excel: Exportar a Excel
+            Install Goals: Instala Goals
+            Tags: Etiquetas
+            Split a transaction: Divide una transacción
+            Import from a file: Importa desde un archivo
+            Savings plans: Planes de ahorro
+            Debts: Deudas
+            Scheduled payments: Pagos programados
+            Investments (beta): Inversiones (beta)
+            Charts: Gráficas
+            Net worth: Patrimonio
+            Save time: Ahorra tiempo
+            Category rules: Reglas de categorías
+            Categorize pending transactions: Categoriza transacciones pendientes
+            Your account: Tu cuenta
+            Profile and password: Perfil y contraseña
+            Notifications and emails: Notificaciones y correos
+            Privacy and security: Privacidad y seguridad
             Help: Ayuda
             FAQ: Preguntas frecuentes
             Developers: Desarrolladores
@@ -134,16 +151,33 @@ nav:
       - Create your account: getting-started/create-account.md
       - Set up Goals in 5 minutes: getting-started/set-up.md
       - Record your first expense: getting-started/first-expense.md
+      - Install Goals: getting-started/install.md
   - Everyday money:
       - Transactions: everyday-money/transactions.md
       - Bank accounts: everyday-money/bank-accounts.md
       - Credit cards: everyday-money/credit-cards.md
       - Categories: everyday-money/categories.md
+      - Tags: everyday-money/tags.md
+      - Split a transaction: everyday-money/split.md
+      - Import from a file: everyday-money/import.md
   - Plans:
       - Budgets: plans/budgets.md
+      - Savings plans: plans/savings.md
+      - Debts: plans/debts.md
+      - Scheduled payments: plans/scheduled-payments.md
+      - Investments (beta): plans/investments.md
   - Your numbers:
       - Dashboard: your-numbers/dashboard.md
+      - Charts: your-numbers/charts.md
+      - Net worth: your-numbers/net-worth.md
       - Export to Excel: your-numbers/export.md
+  - Save time:
+      - Category rules: save-time/rules.md
+      - Categorize pending transactions: save-time/categorize.md
+  - Your account:
+      - Profile and password: your-account/profile.md
+      - Notifications and emails: your-account/notifications.md
+      - Privacy and security: your-account/security.md
   - Help:
       - FAQ: help/faq.md
   # Temporary: moves to the goals-server and goals-client READMEs (D7, D8)

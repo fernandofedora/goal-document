@@ -61,3 +61,6 @@ Moving money from one of your accounts to another, or paying your credit card, i
 - [Bank accounts](bank-accounts.md)
 - [Categories](categories.md)
 - [Budgets](../plans/budgets.md)
+- [Split a transaction](split.md)
+- [Import transactions from a file](import.md)
+- [Categorize pending transactions](../save-time/categorize.md)
