@@ -3,23 +3,29 @@ site_description: Documentación técnica y manual de usuario del goals-system
 site_url: https://fernandofedora.github.io/goal-document/
 repo_url: https://github.com/fernandofedora/goal-document
 repo_name: goal-document
-edit_uri: edit/main/goal-document/docs/
+edit_uri: edit/main/docs/
 theme:
   name: material
   features:
     - navigation.top
     - navigation.tabs
     - content.code.copy
+  logo: assets/logo.svg
+  favicon: assets/logo.svg
+  # System font stack, like the app (and no request to Google Fonts)
+  font: false
   palette:
-    - scheme: default
-      primary: indigo
-      accent: indigo
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Dark mode
-    - scheme: slate
-      primary: indigo
-      accent: indigo
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Light mode
@@ -37,32 +43,31 @@ markdown_extensions:
         - name: mermaid
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
-  - pymdownx.tabbed
+  - pymdownx.tabbed:
+      alternate_style: true
   - pymdownx.highlight
   - pymdownx.tasklist
   - md_in_html
+extra_css:
+  - stylesheets/goals.css
 plugins:
   - search
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/fernandofedora
-    - icon: fontawesome/brands/github
+      link: https://github.com/fernandofedora/goal-document
+      name: goal-document (this site)
+    - icon: fontawesome/solid/display
       link: https://github.com/fernandofedora/goals-client
-      name: goals-client
-    - icon: fontawesome/brands/github
+      name: goals-client (web app)
+    - icon: fontawesome/solid/server
       link: https://github.com/fernandofedora/goals-server
-      name: goals-server
+      name: goals-server (API)
 nav:
   - Home: index.md
-  - Repositorios:
-      - Repositorios: repos.md
-      - API (goals-server): https://github.com/fernandofedora/goals-server
-      - Frontend (goals-client): https://github.com/fernandofedora/goals-client
+  - Repositorios: repos.md
   - Desarrolladores:
       - Introducción técnica: dev/index.md
-      - Repositorios (goals-client): https://github.com/fernandofedora/goals-client
-      - Repositorios (goals-server): https://github.com/fernandofedora/goals-server
       - Arquitectura: dev/arquitectura.md
       - Contribución: dev/contribucion.md
       - Frontend (goals-client): dev/frontend.md
