@@ -143,7 +143,10 @@
 }
 
 /* ---------- Sidebar: current page as a tinted pill, like the app's menu ---------- */
-.md-nav__item .md-nav__link--active {
+/* The second selector beats Material's mobile-drawer rule, which would paint
+   the text brand green on the tint (3.8:1 in dark mode, below AA). */
+.md-nav__item .md-nav__link--active,
+.md-nav--primary .md-nav__item--active > .md-nav__link.md-nav__link--active {
   color: var(--goals-nav-active-fg);
   background-color: var(--goals-nav-active);
   font-weight: 600;
@@ -224,4 +227,23 @@
 :focus-visible {
   outline: 2px solid var(--md-primary-fg-color--light);
   outline-offset: 2px;
+}
+
+/* ---------- Home: link cards, styled like the app's cards ---------- */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid > .card {
+  background-color: var(--goals-surface);
+  border: 1px solid var(--goals-border);
+  border-radius: 0.5rem;
+  box-shadow: none;
+}
+
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid > .card:hover {
+  border-color: var(--md-typeset-a-color);
+  box-shadow: none;
+}
+
+.md-typeset .grid.cards > ul > li > p:last-child a {
+  font-weight: 600;
 }

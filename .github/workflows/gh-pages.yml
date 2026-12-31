@@ -9,8 +9,11 @@ jobs:
   build-deploy:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+        with:
+          # Full history, so each page can show the date it was last changed
+          fetch-depth: 0
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.x'
       - name: Install MkDocs and plugins
@@ -23,5 +26,7 @@ jobs:
           git config user.email github-actions@github.com
       - name: Build site
         run: mkdocs build --strict
+        env:
+          DISABLE_MKDOCS_2_WARNING: 'true'
       - name: Deploy to GitHub Pages
         run: mkdocs gh-deploy --force
