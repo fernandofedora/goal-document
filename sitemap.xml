@@ -204,6 +204,20 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/help/faq/"/>
     </url>
     <url>
+        <loc>https://fernandofedora.github.io/goal-document/help/glossary/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/help/glossary/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/help/glossary/"/>
+    </url>
+    <url>
+        <loc>https://fernandofedora.github.io/goal-document/help/report-a-problem/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/help/report-a-problem/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/help/report-a-problem/"/>
+    </url>
+    <url>
         <loc>https://fernandofedora.github.io/goal-document/plans/budgets/</loc>
         <lastmod>2026-12-31</lastmod>
         <changefreq>daily</changefreq>
@@ -503,6 +517,20 @@
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/help/faq/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/help/faq/"/>
+    </url>
+    <url>
+        <loc>https://fernandofedora.github.io/goal-document/es/help/glossary/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/help/glossary/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/help/glossary/"/>
+    </url>
+    <url>
+        <loc>https://fernandofedora.github.io/goal-document/es/help/report-a-problem/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/help/report-a-problem/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/help/report-a-problem/"/>
     </url>
     <url>
         <loc>https://fernandofedora.github.io/goal-document/es/plans/budgets/</loc>
