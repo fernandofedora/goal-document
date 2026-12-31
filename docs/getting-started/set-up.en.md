@@ -7,6 +7,8 @@ Do this once, before you record transactions. It makes every amount show the rig
 1. Open **Settings** → **Currency**.
 2. Search for your currency by name, code or symbol, and select it.
 
+![Settings, Currency section](../assets/screenshots/en/getting-started/currency.png)
+
 !!! info
     Goals only changes the symbol it shows. It does not convert amounts between currencies.
 
@@ -35,6 +37,8 @@ You can also add the card's limit and its statement and due days. See [Credit ca
 1. Open **Settings** → **Categories**.
 2. Select **Add suggested categories**. Goals adds a ready-made list in your language: Home, Food, Transportation, Health, Salary and more, with their subcategories.
 3. Rename, delete or add your own with **+ Add**.
+
+![Settings, Categories section with the suggested categories](../assets/screenshots/en/everyday-money/categories.png)
 
 See [Categories](../everyday-money/categories.md).
 

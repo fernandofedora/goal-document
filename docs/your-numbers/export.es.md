@@ -10,6 +10,8 @@ Descarga tus números como un archivo de Excel (.xlsx) para guardar una copia, c
 2. En el **Resumen**, elige el periodo que quieres: un mes, un año completo, todo el tiempo o un rango de fechas. Mira [Elige un periodo](dashboard.md#elige-un-periodo).
 3. Selecciona **Exportar XLSX**. El archivo se descarga en tu dispositivo.
 
+![El Resumen de la pantalla de Inicio, con el botón Exportar XLSX arriba a la derecha](../assets/screenshots/es/your-numbers/dashboard.png)
+
 ## Qué trae el archivo
 
 | Hoja | Qué contiene |

@@ -10,6 +10,8 @@ Download your numbers as an Excel file (.xlsx) to keep a copy, share it with you
 2. In the **Overview**, pick the period you want: a month, a full year, all time, or a date range. See [Pick a period](dashboard.md#pick-a-period).
 3. Select **Export XLSX**. The file downloads to your device.
 
+![The Overview on the dashboard, with the Export XLSX button at the top right](../assets/screenshots/en/your-numbers/dashboard.png)
+
 ## What's in the file
 
 | Sheet | What it holds |

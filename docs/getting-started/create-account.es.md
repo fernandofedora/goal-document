@@ -11,6 +11,8 @@ Necesitas un correo que puedas abrir: Goals te envía un enlace para confirmarlo
 3. Verás **¡Revisa tu correo!**. Abre el correo de Goals y selecciona el enlace de verificación.
 4. Cuando veas **¡Cuenta verificada!**, selecciona **Ir al inicio de sesión**.
 
+![El formulario Crear cuenta, con Nombre, Correo electrónico y Contraseña](../assets/screenshots/es/getting-started/sign-up.png)
+
 !!! tip "Consejo"
     Tu cuenta empieza en el idioma en que estaba la página de registro. Puedes cambiarlo después desde la barra superior.
 

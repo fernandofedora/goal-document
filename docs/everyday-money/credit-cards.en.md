@@ -26,6 +26,8 @@ Open **Accounts** and select the card. If you added its credit details, you see:
 - The spending of the **Current cycle**, from one statement day to the next.
 - The last statement: what was **To pay**, what you **Paid**, and the date it is due.
 
+![A credit card page with the limit used, the current cycle and the last statement](../assets/screenshots/en/everyday-money/card-detail.png)
+
 When a card uses 80% of its limit or more, Goals warns you on the card and on your dashboard.
 
 !!! tip

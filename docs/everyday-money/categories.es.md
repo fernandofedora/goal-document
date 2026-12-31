@@ -22,6 +22,8 @@ Selecciona **Agregar categorías sugeridas**. Goals agrega una lista lista para 
 
 Si lo vuelves a usar más adelante, solo agrega las que te faltan.
 
+![Ajustes, sección Categorías con categorías de gasto y sus subcategorías](../assets/screenshots/es/everyday-money/categories.png)
+
 ## Agrega una categoría
 
 1. Selecciona **+ Agregar**.

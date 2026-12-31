@@ -11,6 +11,8 @@ You need an email address you can open: Goals sends you a link to confirm it bef
 3. You see **Check your email!**. Open the email from Goals and select the verification link.
 4. When you see **Account verified!**, select **Go to sign in**.
 
+![The Create account form, with Name, Email and Password](../assets/screenshots/en/getting-started/sign-up.png)
+
 !!! tip
     Your account starts in the language the sign-up page was in. You can change it later from the top bar.
 

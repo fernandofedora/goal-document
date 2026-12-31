@@ -26,11 +26,15 @@ A budget is a spending limit for a period: a week, a month or a quarter. Goals a
 
 Each row in **Budgets** shows how much is left (or how much you went over) and how many days are left in the period.
 
+![The Budgets list with four budgets](../assets/screenshots/en/plans/budgets.png)
+
 Select a budget to open it. You see:
 
 - **Assigned**, **Spent** and **Available** for the current period.
 - **Cumulative spending** day by day. The dotted line shows where you were on the same day of the previous period, so you can tell if you're spending faster.
 - **Expenses this period**: the transactions that count against it.
+
+![A budget page with Assigned, Spent and Available, and the cumulative spending chart](../assets/screenshots/en/plans/budget-detail.png)
 
 Use the arrows to look at earlier periods.
 

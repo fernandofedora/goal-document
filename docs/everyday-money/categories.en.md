@@ -22,6 +22,8 @@ Select **Add suggested categories**. Goals adds a ready-made list in your langua
 
 If you run it again later, it only adds the ones you're missing.
 
+![Settings, Categories section with expense categories and their subcategories](../assets/screenshots/en/everyday-money/categories.png)
+
 ## Add a category
 
 1. Select **+ Add**.

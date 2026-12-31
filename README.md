@@ -37,6 +37,7 @@ mkdocs build --strict
 | `docs/` | The pages: each one is a pair, `name.en.md` + `name.es.md` |
 | `docs/assets/` | Logo and images (screenshots go in `assets/screenshots/<en\|es>/`) |
 | `templates/` | The page template, in both languages (not published) |
+| `scripts/demo-data.mjs` | Creates the demo users for the screenshots, on a local server only |
 | `docs/stylesheets/goals.css` | Goals colors and small theme adjustments |
 | `requirements.txt` | Pinned MkDocs and plugin versions, used locally and in CI |
 | `.github/workflows/gh-pages.yml` | Builds and publishes the site on every push to `main` |
@@ -61,6 +62,27 @@ language: write a page in English first, then its Spanish pair.
 Copy `templates/guide.en.md` and `templates/guide.es.md`, fill them in, and delete the
 comments and any section you don't need. Each guide follows the same shape: what it is
 for, where to find it in the app, numbered steps, a screenshot, tips, and related pages.
+
+## Screenshots
+
+Screenshots live in `docs/assets/screenshots/<en|es>/<section>/<name>.png`, one copy per
+language. They show only made-up data from two demo users, never a real account.
+
+To take them again:
+
+1. Start the local `goals-server` against your **local** database. Point its mail at an
+   address that doesn't exist, so nothing can be sent:
+   `EMAIL_HOST=127.0.0.1 EMAIL_PORT=9 npm run dev`
+2. Start `goals-client` with `npm run dev`.
+3. Create the demo users: `node scripts/demo-data.mjs ../goals-server`.
+   It refuses to run if the database or the API is not local. Each run deletes and recreates
+   `demo-en@example.com` (Alex Demo) and `demo-es@example.com` (Ana Demo), with three months
+   of transactions that end today. Their password is `DemoGoals2026!`, or the value of
+   `DEMO_PASSWORD`.
+4. Sign in as each user at `http://localhost:5173`, in the light theme, and capture the page
+   at 1280 × 800 (390 × 844 for phone shots). Before signing in as the Spanish user, set the
+   sign-in page to Spanish.
+5. Keep each image under 200 KB, and check that no real name, email or amount shows up.
 
 ## Colors
 
