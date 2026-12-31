@@ -1,14 +1,21 @@
-site_name: Goals System Docs
-site_description: Documentación técnica y manual de usuario del goals-system
+site_name: Goals Help
+site_description: How to use Goals, the personal finance app
 site_url: https://fernandofedora.github.io/goal-document/
 repo_url: https://github.com/fernandofedora/goal-document
 repo_name: goal-document
 edit_uri: edit/main/docs/
 theme:
   name: material
+  language: en
   features:
-    - navigation.top
     - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - navigation.footer
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.action.edit
     - content.code.copy
   logo: assets/logo.svg
   favicon: assets/logo.svg
@@ -21,16 +28,17 @@ theme:
       accent: custom
       toggle:
         icon: material/weather-night
-        name: Dark mode
+        name: Switch to dark mode
     - media: "(prefers-color-scheme: dark)"
       scheme: slate
       primary: custom
       accent: custom
       toggle:
         icon: material/weather-sunny
-        name: Light mode
+        name: Switch to light mode
   icon:
     repo: fontawesome/brands/github
+    edit: material/pencil
 markdown_extensions:
   - admonition
   - toc:
@@ -52,6 +60,53 @@ extra_css:
   - stylesheets/goals.css
 plugins:
   - search
+  # English is the main language (site root); Spanish lives under /es/.
+  # Each page is a pair: name.en.md + name.es.md. A page with no suffix
+  # (the developer pages, until D9) is shown in both languages.
+  - i18n:
+      docs_structure: suffix
+      fallback_to_default: true
+      reconfigure_material: true
+      reconfigure_search: true
+      languages:
+        - locale: en
+          name: English
+          default: true
+          build: true
+        - locale: es
+          name: Español
+          build: true
+          site_name: Ayuda de Goals
+          site_description: Cómo usar Goals, la app de finanzas personales
+          nav_translations:
+            Home: Inicio
+            Getting started: Primeros pasos
+            Everyday money: Tu dinero día a día
+            Transactions: Transacciones
+            Credit cards: Tarjetas de crédito
+            Plans: Planes
+            Budgets: Presupuestos
+            Your numbers: Ver tus números
+            Reports: Reportes
+            Help: Ayuda
+            FAQ: Preguntas frecuentes
+            Developers: Desarrolladores
+            Repositories: Repositorios
+  # The old pages were Spanish, so their URLs go to the Spanish version.
+  - redirects:
+      redirect_maps:
+        user/guia-inicio.md: https://fernandofedora.github.io/goal-document/es/getting-started/
+        user/transacciones.md: https://fernandofedora.github.io/goal-document/es/everyday-money/transactions/
+        user/tarjetas.md: https://fernandofedora.github.io/goal-document/es/everyday-money/credit-cards/
+        user/presupuestos.md: https://fernandofedora.github.io/goal-document/es/plans/budgets/
+        user/reportes.md: https://fernandofedora.github.io/goal-document/es/your-numbers/reports/
+        user/faq.md: https://fernandofedora.github.io/goal-document/es/help/faq/
+  - glightbox
+  - git-revision-date-localized:
+      type: date
+      fallback_to_build_date: true
+      # New pages have no commit yet while previewing: log it, don't fail
+      strict: false
 extra:
   social:
     - icon: fontawesome/brands/github
@@ -65,27 +120,31 @@ extra:
       name: goals-server (API)
 nav:
   - Home: index.md
-  - Repositorios: repos.md
-  - Desarrolladores:
-      - Introducción técnica: dev/index.md
-      - Arquitectura: dev/arquitectura.md
-      - Contribución: dev/contribucion.md
-      - Frontend (goals-client): dev/frontend.md
-      - Backend/API (goals-server): dev/backend.md
-      - Colección Postman: dev/postman.md
-      - Scripts de prueba: dev/scripts.md
-      - Base de datos: dev/base-datos.md
-      - Instalación: dev/instalacion.md
-      - Configuración: dev/configuracion.md
-      - Flujo de desarrollo: dev/workflow.md
-      - Seguridad: dev/seguridad.md
-      - Pruebas: dev/tests.md
-      - Despliegue: dev/deploy.md
-  - Usuarios:
-      - Guía de inicio: user/guia-inicio.md
-      - Transacciones: user/transacciones.md
-      - Presupuestos: user/presupuestos.md
-      - Tarjetas: user/tarjetas.md
-      - Reportes: user/reportes.md
-      - FAQ: user/faq.md
-
+  - Getting started: getting-started/index.md
+  - Everyday money:
+      - Transactions: everyday-money/transactions.md
+      - Credit cards: everyday-money/credit-cards.md
+  - Plans:
+      - Budgets: plans/budgets.md
+  - Your numbers:
+      - Reports: your-numbers/reports.md
+  - Help:
+      - FAQ: help/faq.md
+  # Temporary: moves to the goals-server and goals-client READMEs (D7, D8)
+  # and leaves the site in D9.
+  - Developers:
+      - Repositories: repos.md
+      - dev/index.md
+      - dev/arquitectura.md
+      - dev/contribucion.md
+      - dev/frontend.md
+      - dev/backend.md
+      - dev/postman.md
+      - dev/scripts.md
+      - dev/base-datos.md
+      - dev/instalacion.md
+      - dev/configuracion.md
+      - dev/workflow.md
+      - dev/seguridad.md
+      - dev/tests.md
+      - dev/deploy.md

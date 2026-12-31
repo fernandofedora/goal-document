@@ -1,7 +1,7 @@
-# Tarjetas
+# Tarjetas de crédito
 
 ## Añadir tarjeta
-- En **Settings** > **Credit Cards**: ingresa nombre, color y últimos 4 dígitos.
+- En **Ajustes** → **Tarjetas de Crédito**: ingresa nombre, color y últimos 4 dígitos.
 - Guarda para que esté disponible al registrar gastos.
 
 ## Uso en transacciones

@@ -1,7 +1,7 @@
 # Presupuestos
 
 ## Crear presupuesto mensual
-- En **Transactions** > **Budget**.
+- En **Transacciones** → **Presupuesto**.
 - Selecciona mes y año.
 - Ingresa el monto total disponible para el mes y guarda.
 
