@@ -22,7 +22,7 @@ Every card below follows the same period, except those that say otherwise (such 
 
 | Card | What it answers |
 |---|---|
-| **Net worth** | What your accounts, investments and debts add up to at the close of each month. |
+| **Net worth** | What your accounts and investments, minus your card debt, add up to at the close of each month. See [Net worth](net-worth.md). |
 | **Income vs Expenses** | How much came in and went out, month by month. |
 | **Expense Categories** | Where your spending went. |
 | **Income Categories** | Where your income came from. |

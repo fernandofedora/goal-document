@@ -53,6 +53,13 @@ const today = new Date();
 today.setHours(12, 0, 0, 0);
 const todayIso = iso(today);
 
+/** The date `n` days before today. */
+function daysAgo(n) {
+  const d = new Date(today);
+  d.setDate(d.getDate() - n);
+  return iso(d);
+}
+
 /** Day `day` of the month `offset` months from now, clamped to its length. */
 function dayOf(offset, day) {
   const d = new Date(today.getFullYear(), today.getMonth() + offset, 1, 12);
@@ -78,7 +85,7 @@ const COPY = {
       groceries: 'Groceries', restaurants: 'Restaurants', fuel: 'Fuel',
       streaming: 'Streaming and subscriptions', pharmacy: 'Pharmacy',
       travel: 'Travel', clothing: 'Clothing', toSavings: 'To my savings account',
-      cardPayment: 'Card payment',
+      cardPayment: 'Card payment', personalCare: 'Personal care',
     },
     tx: {
       salary: 'Monthly salary', freelance: 'Website project', rent: 'Apartment rent',
@@ -90,6 +97,11 @@ const COPY = {
     },
     budgets: { groceries: 'Groceries', eatingOut: 'Eating out', trip: 'Vacation', general: 'Everything else' },
     debts: { lent: 'Loan to Sam', car: 'Car loan', lentTo: 'Sam', carTo: 'Demo Bank' },
+    plans: { emergency: 'Emergency fund', laptop: 'New laptop', deposit: 'Monthly deposit' },
+    scheduled: { rent: 'Rent', salary: 'Salary', streaming: 'Video streaming', gym: 'Gym' },
+    rules: { fuel: 'Gas stations', fuelText: 'gas', streaming: 'Streaming', streamingText: 'streaming' },
+    pending: { coffee: 'Corner coffee shop', books: 'Bookstore', taxi: 'Taxi ride' },
+    split: { total: 'Big supermarket run', food: 'Food', medicine: 'Medicine' },
   },
   es: {
     email: 'demo-es@example.com',
@@ -105,6 +117,7 @@ const COPY = {
       restaurants: 'Restaurantes', fuel: 'Combustible',
       streaming: 'Streaming y suscripciones', pharmacy: 'Farmacia', travel: 'Viajes',
       clothing: 'Ropa', toSavings: 'A mi cuenta de ahorro', cardPayment: 'Pago de tarjeta',
+      personalCare: 'Cuidado personal',
     },
     tx: {
       salary: 'Salario del mes', freelance: 'Proyecto web', rent: 'Alquiler del departamento',
@@ -116,6 +129,11 @@ const COPY = {
     },
     budgets: { groceries: 'Supermercado', eatingOut: 'Comida fuera', trip: 'Vacaciones', general: 'Todo lo demás' },
     debts: { lent: 'Préstamo a Sam', car: 'Préstamo del auto', lentTo: 'Sam', carTo: 'Banco Demo' },
+    plans: { emergency: 'Fondo de emergencia', laptop: 'Laptop nueva', deposit: 'Depósito del mes' },
+    scheduled: { rent: 'Alquiler', salary: 'Salario', streaming: 'Streaming de video', gym: 'Gimnasio' },
+    rules: { fuel: 'Gasolineras', fuelText: 'gasolin', streaming: 'Streaming', streamingText: 'streaming' },
+    pending: { coffee: 'Cafetería de la esquina', books: 'Librería', taxi: 'Viaje en taxi' },
+    split: { total: 'Compra grande del súper', food: 'Comida', medicine: 'Medicinas' },
   },
 };
 
@@ -136,8 +154,13 @@ async function removeUser(email) {
 
   await sequelize.transaction(async (transaction) => {
     const opts = (where) => ({ where, transaction });
-    const txIds = await ids(Transaction);
+    // Split purchases keep their total in a hidden row the default scope skips.
+    const txIds = (
+      await Transaction.unscoped().findAll({ where: { UserId }, attributes: ['id'], transaction })
+    ).map((r) => r.id);
     if (txIds.length) await TransactionTag.destroy(opts({ TransactionId: txIds }));
+    await Transaction.unscoped().destroy(opts({ UserId, splitOfId: { [Op.ne]: null } }));
+    await Transaction.unscoped().destroy(opts({ UserId }));
     const budgetIds = await ids(SpendingBudget);
     if (budgetIds.length) {
       await SpendingBudgetCategory.destroy(opts({ SpendingBudgetId: budgetIds }));
@@ -286,7 +309,70 @@ async function seed(lang) {
     startDate: dayOf(-2, 1), counterpartyName: d.carTo,
   });
 
-  return { email: c.email, transactions: txs.length };
+  // A purchase split in two parts, and three expenses left without a
+  // category (for the Categorize guide). Their names match no rule.
+  const sp = c.split;
+  const big = await api('POST', '/transactions', {
+    type: 'expense', description: sp.total, amount: 100, date: daysAgo(3),
+    categoryId: cat.groceries, ...card(visa),
+  });
+  await api('PUT', `/transactions/${big.id}/split`, {
+    parts: [
+      { amount: 78, categoryId: cat.groceries, description: sp.food },
+      { amount: 22, categoryId: cat.pharmacy, description: sp.medicine },
+    ],
+  });
+  const p = c.pending;
+  await api('POST', '/transactions', { type: 'expense', description: p.coffee, amount: 4.5, date: daysAgo(2), ...cash });
+  await api('POST', '/transactions', { type: 'expense', description: p.books, amount: 23.9, date: daysAgo(1), ...card(master) });
+  await api('POST', '/transactions', { type: 'expense', description: p.taxi, amount: 18, date: todayIso, ...cash });
+
+  // Category rules, created after the transactions so they change nothing
+  const r = c.rules;
+  await api('POST', '/rules', {
+    name: r.fuel, field: 'description', operator: 'contains', value: r.fuelText, categoryId: cat.fuel,
+  });
+  await api('POST', '/rules', {
+    name: r.streaming, field: 'description', operator: 'contains', value: r.streamingText,
+    categoryId: cat.streaming,
+  });
+
+  // Savings plans with a few manual contributions
+  const pl = c.plans;
+  const emergency = await api('POST', '/savings/plans', {
+    name: pl.emergency, targetAmount: 6000, initialAmount: 1500, targetDate: dayOf(12, 1),
+  });
+  for (const m of [-2, -1, 0]) {
+    await api('POST', '/savings/contributions', {
+      planId: emergency.id, amount: 300, date: dayOf(m, 3), note: pl.deposit,
+    });
+  }
+  const laptop = await api('POST', '/savings/plans', { name: pl.laptop, targetAmount: 1200 });
+  await api('POST', '/savings/contributions', { planId: laptop.id, amount: 150, date: dayOf(-1, 16) });
+  await api('POST', '/savings/contributions', { planId: laptop.id, amount: 200, date: dayOf(0, 16) });
+
+  // Scheduled payments, all starting next month so none runs now
+  const s = c.scheduled;
+  const scheduled = (body) => api('POST', '/scheduled-payments', { period: 'monthly', ...body });
+  await scheduled({
+    name: s.salary, type: 'income', amount: 3200, CategoryId: cat.salary, startDate: dayOf(1, 1),
+    paymentMethod: 'account', AccountId: checking.id,
+  });
+  await scheduled({
+    name: s.rent, type: 'expense', amount: 1100, CategoryId: cat.rent, startDate: dayOf(1, 2),
+    paymentMethod: 'account', AccountId: checking.id,
+  });
+  await scheduled({
+    name: s.streaming, type: 'expense', amount: 15.99, CategoryId: cat.streaming, startDate: dayOf(1, 15),
+    paymentMethod: 'card', CardId: master.id,
+  });
+  const gym = await scheduled({
+    name: s.gym, type: 'expense', amount: 35, CategoryId: cat.personalCare, startDate: dayOf(1, 10),
+    paymentMethod: 'cash',
+  });
+  await api('PUT', `/scheduled-payments/${gym.id}`, { status: 'paused' });
+
+  return { email: c.email, transactions: txs.length + 4 };
 }
 
 try {

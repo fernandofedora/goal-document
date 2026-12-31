@@ -77,8 +77,10 @@ To take them again:
 3. Create the demo users: `node scripts/demo-data.mjs ../goals-server`.
    It refuses to run if the database or the API is not local. Each run deletes and recreates
    `demo-en@example.com` (Alex Demo) and `demo-es@example.com` (Ana Demo), with three months
-   of transactions that end today. Their password is `DemoGoals2026!`, or the value of
-   `DEMO_PASSWORD`.
+   of transactions that end today, budgets, debts, savings plans, scheduled payments (all
+   starting next month), category rules, a split purchase and three expenses without a
+   category. Their password is `DemoGoals2026!`, or the value of `DEMO_PASSWORD`.
+   The import screenshots use a small made-up CSV uploaded by hand; undo the import afterwards.
 4. Sign in as each user at `http://localhost:5173`, in the light theme, and capture the page
    at 1280 × 800 (390 × 844 for phone shots). Before signing in as the Spanish user, set the
    sign-in page to Spanish.
