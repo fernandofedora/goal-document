@@ -1,7 +1,7 @@
 # Guía de inicio
 
 ## ¿Qué es goals-system?
-Una herramienta para registrar ingresos e ingresos, controlar gastos con presupuestos mensuales y visualizar reportes claros. Ideal para llevar el control personal de finanzas.
+Una herramienta para registrar ingresos y gastos, controlar gastos con presupuestos mensuales y visualizar reportes claros. Ideal para llevar el control personal de finanzas.
 
 ## Crear tu cuenta
 - Regístrate con tu nombre, correo y una contraseña segura.
