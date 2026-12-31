@@ -113,6 +113,20 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/dev/workflow/"/>
     </url>
     <url>
+        <loc>https://fernandofedora.github.io/goal-document/everyday-money/bank-accounts/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/everyday-money/bank-accounts/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/everyday-money/bank-accounts/"/>
+    </url>
+    <url>
+        <loc>https://fernandofedora.github.io/goal-document/everyday-money/categories/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/everyday-money/categories/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/everyday-money/categories/"/>
+    </url>
+    <url>
         <loc>https://fernandofedora.github.io/goal-document/everyday-money/credit-cards/</loc>
         <lastmod>2026-12-31</lastmod>
         <changefreq>daily</changefreq>
@@ -127,11 +141,32 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/everyday-money/transactions/"/>
     </url>
     <url>
+        <loc>https://fernandofedora.github.io/goal-document/getting-started/create-account/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/getting-started/create-account/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/getting-started/create-account/"/>
+    </url>
+    <url>
+        <loc>https://fernandofedora.github.io/goal-document/getting-started/first-expense/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/getting-started/first-expense/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/getting-started/first-expense/"/>
+    </url>
+    <url>
         <loc>https://fernandofedora.github.io/goal-document/getting-started/</loc>
         <lastmod>2026-12-31</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/getting-started/"/>
         <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://fernandofedora.github.io/goal-document/getting-started/set-up/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/getting-started/set-up/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/getting-started/set-up/"/>
     </url>
     <url>
         <loc>https://fernandofedora.github.io/goal-document/help/faq/</loc>
@@ -148,11 +183,18 @@
         <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/plans/budgets/"/>
     </url>
     <url>
-        <loc>https://fernandofedora.github.io/goal-document/your-numbers/reports/</loc>
+        <loc>https://fernandofedora.github.io/goal-document/your-numbers/dashboard/</loc>
         <lastmod>2026-12-31</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/your-numbers/reports/"/>
-        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/your-numbers/reports/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/your-numbers/dashboard/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/your-numbers/dashboard/"/>
+    </url>
+    <url>
+        <loc>https://fernandofedora.github.io/goal-document/your-numbers/export/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/your-numbers/export/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/your-numbers/export/"/>
     </url>
     <url>
         <loc>https://fernandofedora.github.io/goal-document/es/</loc>
@@ -267,6 +309,20 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/dev/workflow/"/>
     </url>
     <url>
+        <loc>https://fernandofedora.github.io/goal-document/es/everyday-money/bank-accounts/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/everyday-money/bank-accounts/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/everyday-money/bank-accounts/"/>
+    </url>
+    <url>
+        <loc>https://fernandofedora.github.io/goal-document/es/everyday-money/categories/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/everyday-money/categories/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/everyday-money/categories/"/>
+    </url>
+    <url>
         <loc>https://fernandofedora.github.io/goal-document/es/everyday-money/credit-cards/</loc>
         <lastmod>2026-12-31</lastmod>
         <changefreq>daily</changefreq>
@@ -281,11 +337,32 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/everyday-money/transactions/"/>
     </url>
     <url>
+        <loc>https://fernandofedora.github.io/goal-document/es/getting-started/create-account/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/getting-started/create-account/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/getting-started/create-account/"/>
+    </url>
+    <url>
+        <loc>https://fernandofedora.github.io/goal-document/es/getting-started/first-expense/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/getting-started/first-expense/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/getting-started/first-expense/"/>
+    </url>
+    <url>
         <loc>https://fernandofedora.github.io/goal-document/es/getting-started/</loc>
         <lastmod>2026-12-31</lastmod>
         <changefreq>daily</changefreq>
         <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/getting-started/"/>
         <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/getting-started/"/>
+    </url>
+    <url>
+        <loc>https://fernandofedora.github.io/goal-document/es/getting-started/set-up/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/getting-started/set-up/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/getting-started/set-up/"/>
     </url>
     <url>
         <loc>https://fernandofedora.github.io/goal-document/es/help/faq/</loc>
@@ -302,10 +379,17 @@
         <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/plans/budgets/"/>
     </url>
     <url>
-        <loc>https://fernandofedora.github.io/goal-document/es/your-numbers/reports/</loc>
+        <loc>https://fernandofedora.github.io/goal-document/es/your-numbers/dashboard/</loc>
         <lastmod>2026-12-31</lastmod>
         <changefreq>daily</changefreq>
-        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/your-numbers/reports/"/>
-        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/your-numbers/reports/"/>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/your-numbers/dashboard/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/your-numbers/dashboard/"/>
+    </url>
+    <url>
+        <loc>https://fernandofedora.github.io/goal-document/es/your-numbers/export/</loc>
+        <lastmod>2026-12-31</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="es" href="https://fernandofedora.github.io/goal-document/es/your-numbers/export/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://fernandofedora.github.io/goal-document/your-numbers/export/"/>
     </url>
 </urlset>
