@@ -11,3 +11,5 @@ Cuando termines, estas guías te ayudan en el día a día:
 - [Transacciones](../everyday-money/transactions.md): registra, busca y corrige tus gastos e ingresos.
 - [Presupuestos](../plans/budgets.md): ponte un límite y mira cuánto te queda.
 - [Pantalla de Inicio](../your-numbers/dashboard.md): mira tu mes de un vistazo.
+
+¿Quieres Goals en tu pantalla de inicio? [Instálalo en tu teléfono o computadora](install.md).
