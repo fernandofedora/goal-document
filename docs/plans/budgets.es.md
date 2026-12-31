@@ -26,11 +26,15 @@ Un presupuesto es un límite de gasto para un periodo: una semana, un mes o un t
 
 Cada fila de **Presupuestos** muestra cuánto te queda (o cuánto te pasaste) y cuántos días le quedan al periodo.
 
+![La lista Presupuestos con cuatro presupuestos](../assets/screenshots/es/plans/budgets.png)
+
 Selecciona un presupuesto para abrirlo. Ves:
 
 - **Asignado**, **Gastado** y **Disponible** en el periodo actual.
 - El **Gasto acumulado** día a día. La línea punteada muestra lo que llevabas el mismo día del periodo anterior, para que sepas si estás gastando más rápido.
 - **Gastos del periodo**: las transacciones que cuentan para él.
+
+![La página de un presupuesto con Asignado, Gastado y Disponible, y la gráfica de gasto acumulado](../assets/screenshots/es/plans/budget-detail.png)
 
 Usa las flechas para ver periodos anteriores.
 

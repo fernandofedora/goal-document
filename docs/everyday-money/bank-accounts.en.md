@@ -24,6 +24,8 @@ Turn on **Do not integrate** for an account you don't want mixed with your every
 
 The **Accounts** page shows your **Total balance** and a card for each account, with how its balance changed over the last 12 months.
 
+![The Accounts page with two bank accounts and two credit cards](../assets/screenshots/en/everyday-money/accounts.png)
+
 Select an account to open it. You see its **Current balance**, a summary of income and expenses, and the list of its transactions. To record a transaction straight into this account, select **+ Transaction**: the account comes already chosen.
 
 ## Edit or hide an account
