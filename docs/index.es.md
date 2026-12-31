@@ -28,6 +28,6 @@ Goals te ayuda a registrar tus ingresos y gastos, poner presupuestos y ver en qu
 
     Respuestas a las preguntas comunes y cómo avisarnos de un problema.
 
-    [Preguntas frecuentes](help/faq.md)
+    [Preguntas frecuentes](help/faq.md) · [Reporta un problema](help/report-a-problem.md)
 
 </div>

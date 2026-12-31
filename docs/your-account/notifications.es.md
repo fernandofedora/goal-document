@@ -23,7 +23,7 @@ Selecciona **Marcar todas como leídas** para limpiarlas.
 | **Alertas de presupuesto** | Cuando un [presupuesto](../plans/budgets.md#recibe-un-correo-antes-de-quedarte-sin-presupuesto) llega al 80% de su límite en su periodo actual, y otra vez al 100%. |
 | **Resumen mensual** | El día 1 de cada mes: cómo te fue el mes anterior, con ingresos, gastos, en qué gastaste más y tus metas. |
 
-Usa el interruptor de cada uno para activarlo o desactivarlo. El cambio se guarda al instante.
+Los dos vienen activados. Usa el interruptor de cada uno para desactivarlo o volver a activarlo. El cambio se guarda al instante.
 
 ### Deja de recibir el resumen desde el correo
 

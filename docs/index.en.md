@@ -28,6 +28,6 @@ Goals helps you track your income and expenses, set budgets and see where your m
 
     Answers to common questions, and how to tell us about a problem.
 
-    [FAQ](help/faq.md)
+    [FAQ](help/faq.md) · [Report a problem](help/report-a-problem.md)
 
 </div>
