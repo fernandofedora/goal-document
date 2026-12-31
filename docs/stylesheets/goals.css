@@ -247,3 +247,11 @@
 .md-typeset .grid.cards > ul > li > p:last-child a {
   font-weight: 600;
 }
+
+/* ---------- Screenshots ---------- */
+/* App screenshots share the page's light background: a thin border and the
+   card radius keep them from blending into the text around them. */
+.md-typeset img[src*="assets/screenshots/"] {
+  border: 1px solid var(--goals-border);
+  border-radius: 0.5rem;
+}

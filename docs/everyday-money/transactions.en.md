@@ -16,12 +16,16 @@ Every expense and every income you record is a transaction. Your balances, budge
     - For an income, choose the **Income method**: **Cash** or **Account** (then pick the account).
 7. Select **+ Add Expense** or **+ Add Income**.
 
+![The Add Transaction form on the Transactions page](../assets/screenshots/en/everyday-money/transactions-form.png)
+
 !!! tip "Faster: the + Transaction button"
-    From any page, select **+ Transaction** in the top bar or press ++n++. The same form opens in a window, with today's date already set. Select **Save and add another** to record several in a row.
+    From any page, select **+ Transaction** in the top bar (on a phone, the round **+** button at the bottom right) or press ++n++. The same form opens in a window, with today's date already set. Select **Save and add another** to record several in a row.
 
 ## Find a transaction
 
 The **Transaction History** below the form shows one month at a time.
+
+![Transaction History with the month and year selectors, the search box and Filters](../assets/screenshots/en/everyday-money/transactions-history.png)
 
 - Change the month and year with the two selectors.
 - Type in **Search by description** to find a transaction by its name.

@@ -16,12 +16,16 @@ Cada gasto y cada ingreso que registras es una transacción. Tus saldos, presupu
     - Para un ingreso, elige el **Método de ingreso**: **Efectivo** o **Cuenta** (y luego la cuenta).
 7. Selecciona **+ Agregar Gasto** o **+ Agregar Ingreso**.
 
+![El formulario Agregar Transacción en la página Transacciones](../assets/screenshots/es/everyday-money/transactions-form.png)
+
 !!! tip "Más rápido: el botón + Transacción"
-    Desde cualquier página, selecciona **+ Transacción** en la barra superior o pulsa ++n++. Se abre el mismo formulario en una ventana, con la fecha de hoy ya puesta. Selecciona **Guardar y agregar otra** para registrar varias seguidas.
+    Desde cualquier página, selecciona **+ Transacción** en la barra superior (en el teléfono, el botón redondo **+** abajo a la derecha) o pulsa ++n++. Se abre el mismo formulario en una ventana, con la fecha de hoy ya puesta. Selecciona **Guardar y agregar otra** para registrar varias seguidas.
 
 ## Encuentra una transacción
 
 El **Historial de Transacciones**, debajo del formulario, muestra un mes a la vez.
+
+![Historial de Transacciones con los selectores de mes y año, la búsqueda y Filtros](../assets/screenshots/es/everyday-money/transactions-history.png)
 
 - Cambia el mes y el año con los dos selectores.
 - Escribe en **Buscar por descripción** para encontrar una transacción por su nombre.

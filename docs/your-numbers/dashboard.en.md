@@ -11,6 +11,8 @@ At the top, the **Overview** always shows the totals for the period you choose: 
 - **Month**: choose a month, **Full Year** or **All Time**, and the year.
 - **Range**: choose a start and an end date.
 
+![The dashboard with the Overview and the Net worth card](../assets/screenshots/en/your-numbers/dashboard.png)
+
 Every card below follows the same period, except those that say otherwise (such as the top tags, which always cover the last 30 days).
 
 !!! info

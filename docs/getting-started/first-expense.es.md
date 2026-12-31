@@ -2,7 +2,7 @@
 
 Anota algo que pagaste hoy. Toma menos de un minuto.
 
-**Dónde:** el botón **+ Transacción** de la barra superior, en cualquier página.
+**Dónde:** el botón **+ Transacción** de la barra superior, en cualquier página. En el teléfono, es el botón redondo **+** abajo a la derecha.
 
 1. Selecciona **+ Transacción**, o pulsa ++n++ en el teclado.
 2. Deja **Gasto** seleccionado.
@@ -11,6 +11,10 @@ Anota algo que pagaste hoy. Toma menos de un minuto.
 5. Elige una **Categoría**.
 6. En **Método de Pago**, elige cómo pagaste: **Efectivo**, **Tarjeta** o **Cuenta**. Para una tarjeta o una cuenta, elige cuál.
 7. Selecciona **+ Agregar Gasto**.
+
+![La ventana Nueva transacción con un gasto completado](../assets/screenshots/es/getting-started/quick-add.png)
+
+![La ventana Nueva transacción en el teléfono](../assets/screenshots/es/getting-started/quick-add-mobile.png){ width="300" }
 
 El gasto ya aparece en **Transacciones**, en el saldo de la cuenta o la tarjeta que elegiste, y en **Inicio**.
 

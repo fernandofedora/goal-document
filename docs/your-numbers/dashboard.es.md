@@ -11,6 +11,8 @@ Arriba, el **Resumen** siempre muestra los totales del periodo que elijas: **Ing
 - **Mes**: elige un mes, **Año completo** o **Todo el tiempo**, y el año.
 - **Rango**: elige una fecha de inicio y una de fin.
 
+![La pantalla de Inicio con el Resumen y la tarjeta Patrimonio](../assets/screenshots/es/your-numbers/dashboard.png)
+
 Todas las tarjetas de abajo siguen el mismo periodo, salvo las que dicen otra cosa (como las etiquetas principales, que siempre cubren los últimos 30 días).
 
 !!! info "Nota"

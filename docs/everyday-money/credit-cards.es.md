@@ -26,6 +26,8 @@ Abre **Cuentas** y selecciona la tarjeta. Si agregaste sus datos de crédito, ve
 - El gasto del **Ciclo actual**, de un día de corte al siguiente.
 - El último corte: lo que quedó **Por pagar**, lo que ya **Pagaste** y la fecha límite.
 
+![La página de una tarjeta de crédito con el límite usado, el ciclo actual y el último corte](../assets/screenshots/es/everyday-money/card-detail.png)
+
 Cuando una tarjeta usa el 80% de su límite o más, Goals te avisa en la tarjeta y en tu pantalla de Inicio.
 
 !!! tip "Consejo"

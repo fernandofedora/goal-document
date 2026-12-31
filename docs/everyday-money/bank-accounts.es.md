@@ -24,6 +24,8 @@ Activa **No integrar** en una cuenta que no quieres mezclar con tu dinero del d�
 
 La página **Cuentas** muestra tu **Saldo total** y una tarjeta por cada cuenta, con cómo cambió su saldo en los últimos 12 meses.
 
+![La página Cuentas con dos cuentas bancarias y dos tarjetas de crédito](../assets/screenshots/es/everyday-money/accounts.png)
+
 Selecciona una cuenta para abrirla. Ves su **Saldo actual**, un resumen de ingresos y gastos, y la lista de sus **Movimientos**. Para registrar una transacción directamente en esta cuenta, selecciona **+ Transacción**: la cuenta ya viene elegida.
 
 ## Edita u oculta una cuenta
