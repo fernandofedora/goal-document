@@ -55,6 +55,7 @@ markdown_extensions:
       alternate_style: true
   - pymdownx.highlight
   - pymdownx.tasklist
+  - pymdownx.keys
   - md_in_html
 extra_css:
   - stylesheets/goals.css
@@ -81,13 +82,19 @@ plugins:
           nav_translations:
             Home: Inicio
             Getting started: Primeros pasos
+            Create your account: Crea tu cuenta
+            Set up Goals in 5 minutes: Configura Goals en 5 minutos
+            Record your first expense: Registra tu primer gasto
             Everyday money: Tu dinero día a día
             Transactions: Transacciones
+            Bank accounts: Cuentas bancarias
             Credit cards: Tarjetas de crédito
+            Categories: Categorías
             Plans: Planes
             Budgets: Presupuestos
             Your numbers: Ver tus números
-            Reports: Reportes
+            Dashboard: Pantalla de Inicio
+            Export to Excel: Exportar a Excel
             Help: Ayuda
             FAQ: Preguntas frecuentes
             Developers: Desarrolladores
@@ -99,7 +106,9 @@ plugins:
         user/transacciones.md: https://fernandofedora.github.io/goal-document/es/everyday-money/transactions/
         user/tarjetas.md: https://fernandofedora.github.io/goal-document/es/everyday-money/credit-cards/
         user/presupuestos.md: https://fernandofedora.github.io/goal-document/es/plans/budgets/
-        user/reportes.md: https://fernandofedora.github.io/goal-document/es/your-numbers/reports/
+        user/reportes.md: https://fernandofedora.github.io/goal-document/es/your-numbers/dashboard/
+        # Reports was split into Dashboard and Export to Excel (D2).
+        your-numbers/reports.md: https://fernandofedora.github.io/goal-document/your-numbers/dashboard/
         user/faq.md: https://fernandofedora.github.io/goal-document/es/help/faq/
   - glightbox
   - git-revision-date-localized:
@@ -120,14 +129,21 @@ extra:
       name: goals-server (API)
 nav:
   - Home: index.md
-  - Getting started: getting-started/index.md
+  - Getting started:
+      - getting-started/index.md
+      - Create your account: getting-started/create-account.md
+      - Set up Goals in 5 minutes: getting-started/set-up.md
+      - Record your first expense: getting-started/first-expense.md
   - Everyday money:
       - Transactions: everyday-money/transactions.md
+      - Bank accounts: everyday-money/bank-accounts.md
       - Credit cards: everyday-money/credit-cards.md
+      - Categories: everyday-money/categories.md
   - Plans:
       - Budgets: plans/budgets.md
   - Your numbers:
-      - Reports: your-numbers/reports.md
+      - Dashboard: your-numbers/dashboard.md
+      - Export to Excel: your-numbers/export.md
   - Help:
       - FAQ: help/faq.md
   # Temporary: moves to the goals-server and goals-client READMEs (D7, D8)

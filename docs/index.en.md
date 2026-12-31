@@ -20,7 +20,7 @@ Goals helps you track your income and expenses, set budgets and see where your m
 
 -   **Everyday use**
 
-    Record transactions, manage your cards, set budgets and read your reports.
+    Record transactions, manage your cards, set budgets and read your dashboard.
 
     [Transactions](everyday-money/transactions.md)
 

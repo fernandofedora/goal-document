@@ -1,27 +1,13 @@
 # Getting started
 
-## What is Goals?
-A tool to record your income and expenses, keep spending in check with monthly budgets, and see clear reports. Made for managing your personal finances.
+Three short steps take you from a new account to your first recorded expense. Together they take about ten minutes.
 
-## Create your account
-- Sign up with your name, email and a strong password.
-- Log in. Your session stays active and secure.
+1. **[Create your account](create-account.md)**: sign up, confirm your email and sign in.
+2. **[Set up Goals in 5 minutes](set-up.md)**: pick your currency and language, and add your accounts, cards and categories.
+3. **[Record your first expense](first-expense.md)**: write down something you paid for today.
 
-## Basic setup
-- Categories: create expense and income categories and give each a color. It helps you spot your transactions at a glance.
-- Cards: add your cards (name and last 4 digits). You can pick a color to tell them apart.
-- Budget: set a monthly amount for each month and year to keep your spending in check.
+Once that is done, these guides help you every day:
 
-## Record transactions
-- Choose whether it is an Expense or Income.
-- Fill in: Description, Amount, Date and Category.
-- Payment method: Cash or Card (if you choose Card, pick the card).
-- Save it so it shows up in your history and reports.
-
-## View and export
-- The dashboard shows your balance, spending by category and spending by card.
-- Export to Excel to share or analyze your data.
-
-## Tips
-- Keep your categories consistent.
-- Update your budget every month so you can compare spending.
+- [Transactions](../everyday-money/transactions.md): record, find and fix your expenses and income.
+- [Budgets](../plans/budgets.md): set a limit and see how much you have left.
+- [Dashboard](../your-numbers/dashboard.md): see your month at a glance.
